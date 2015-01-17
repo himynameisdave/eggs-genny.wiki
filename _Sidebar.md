@@ -8,7 +8,7 @@
  - [jQuery](https://github.com/himynameisdave/eggs-genny/wiki/jQuery)
  - [Angular](https://github.com/himynameisdave/eggs-genny/wiki/Angular)
  - [Bootstrap CSS](https://github.com/himynameisdave/eggs-genny/wiki/Bootstrap)
- - GSAP
+ - [GSAP](https://github.com/himynameisdave/eggs-genny/wiki/GSAP)
 3. **Usage**
  - Basic Directory Structure
  - Gulp - Development
