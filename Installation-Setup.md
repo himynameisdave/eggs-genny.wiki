@@ -14,13 +14,14 @@ npm install -g yo bower gulp
 Problems? [See below](https://github.com/himynameisdave/eggs-genny/wiki/Installation-Setup#what-the-s-h-i-t-is-this).
 
 ####Step 2:
-Install the greatest Yeoman genny known to man (step off, [generator-angular](https://github.com/yeoman/generator-angular)!):
+Install the greatest Yeoman genny known to man:
 ```bash
 npm install -g generator-eggs-genny
 ```
+Thats it. You've got eggs-genny on your system.
 
 ####Step 3:
-`cd` into your little rag-tag project and run:
+`[cd](http://en.wikipedia.org/wiki/Cd_%28command%29)` into your little rag-tag project and run:
 ```bash
 yo eggs-genny
 ```
