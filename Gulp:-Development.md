@@ -8,14 +8,31 @@ By default, eggs-genny uses [Gulp](http://gulpjs.com/) as a task-runner (porting
 
 Even if you have no experience with a task runner, that's fine because I'm going to show you the exact commands you have to copy & paste into your terminal to start developing like a boss. Here's a rundown of the essential **development** tasks that eggs-genny offers (we'll cover tasks for building a production-ready app [over here](https://github.com/himynameisdave/eggs-genny/wiki/Gulp:-Build))
 
-#####Default
+####Default
 ```
-gulp OR gulp default
+gulp
 ```
 
-By simply running `gulp`, you will get a watch on all the main dev files under the `app`. Any saved LESS files will compile to CSS. A livereload will be triggered on the change of any of these files (for CSS this is after it is compiled from LESS).
+In Gulp, the `gulp` task is the default task. It sets up a development environment, by running some tasks outlined below:
 
-#####Validate
+#####`serve-me`
+
+This sets up a `localhost` server. The port it listens to by default is `6969`, because I am inappropriate. So you can throw this url into your browser to see your app running right away:
+
+```
+http://localhost:6969/app/index.html
+```
+
+#####`reload-me`
+
+Okay so if you aren't aware yet of the greatest developer tool ever invented, feast your eyes on [LiveReload](https://chrome.google.com/webstore/detail/livereload/jnihajbhpnppcggbcgedagnkighmdlei?hl=en) which is a free Chrome extension that, when configured, runs with Gulp. So you have the LiveReload going on that url above, and then whenever your files are changed, the page automagically reloads.
+
+Here's what 
+
+
+By simply running , you will get a watch on all the main dev files under the `app`. Any saved LESS files will compile to CSS. A livereload will be triggered on the change of any of these files (for CSS this is after it is compiled from LESS).
+
+####Validate
 ```
 gulp validate-me
 ```
