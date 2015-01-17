@@ -10,8 +10,8 @@ First thing is: Do you use the command line? No? Use it. It's 2015. If you don't
 Okay so wtf is Yeoman right? Well, you know how when you start a project there's a lot of setting stuff up and linking files to your `index.html` and making sure you have the most recently updated version of blah blah blah yadda yadda. Yeoman does all that shit for you. There are essentially a bunch of 'generators', eggs-genny being (*the best*) one of them, that ask you a few questions about your project, and then goes ahead and scaffolds the thing out (like puts all the folders and files in the right place with all the boilerplate crap you usually add to the files).
 
 
-Okay so that's pretty neato right? But you're probably still like 'kay I'm not doing this if it's going to be a whole thing'. It's not a whole thing. It's super easy, I promise. In the next chapter we discuss how to install Yeoman and get shit cooking.
+Okay so that's pretty neato right? But you're probably still like 'kay I'm not doing this if it's going to be a whole thing'. It's not a whole thing. It's super easy, I promise. In [the next chapter](https://github.com/himynameisdave/eggs-genny/wiki/Installation-Setup) we discuss how to install Yeoman and get shit cooking.
 
-![let's cook](https://38.media.tumblr.com/a08397eb128ed79d185c4d5795cf83c9/tumblr_n2ln9mkMP21qduh7lo1_500.gif)
+[![let's cook](https://38.media.tumblr.com/a08397eb128ed79d185c4d5795cf83c9/tumblr_n2ln9mkMP21qduh7lo1_500.gif)](https://github.com/himynameisdave/eggs-genny/wiki/Installation-Setup)
 
 
