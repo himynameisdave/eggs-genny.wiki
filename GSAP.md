@@ -37,7 +37,10 @@ The first thing eggs-genny asks you after you tell it you want some GSAP is if y
 ```
 
 **TweenMax** is brought into your `index.html` file as such:
+
+```html
 <script type="text/javascript" src="lib/js/TweenMax.js"></script>
+```
 
 Both are unminified, as the they get minified during the build process. They are both brought in before your main `app.js` file.
 
