@@ -11,3 +11,4 @@ It is included under `app/lib/js/` and will be added to your `index.html` file l
 ```html
 <script type="text/javascript" src="lib/js/jquery.js"></script>
 ```
+The unminified version is used in development but is minified during the build process.
