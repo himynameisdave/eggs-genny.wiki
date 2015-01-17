@@ -36,3 +36,11 @@ The basic directory tree is as follows:
  | | ...all node modules are installed into this directory...
  | package.json
 ```
+
+Pretty ugly, right? Lets go through it.
+
+---
+
+####.bowerrc
+This is the file that tells [Bower](http://bower.io) where it should install shit. This file sets it to `app/lib` so that they will go there while eggs-genny does it's thing.
+
