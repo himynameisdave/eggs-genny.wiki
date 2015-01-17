@@ -3,9 +3,9 @@
 ![GSAP](http://greensock.com/wp-content/themes/greensock/images/greensock-logo.svg)
 >*That sock looks hella dank*
 
-That one's actually pretty sexy though, it's not as bad as their old logo that was a relief to see go:
+That one's actually pretty sexy though, it's not as bad as their old logo which I am shocked made it past some upper management/marketing director type:
 
 ![worseGSAP](http://doitflash.com/wp-content/uploads/2011/07/greensock_logo.png)
-> It's like a man getting electrocuted by an alien
+>*It's like a man getting electrocuted by an alien eel*
 
 Anyway this is by far the greatest animation platform out there. 
