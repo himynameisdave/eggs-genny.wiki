@@ -11,7 +11,7 @@ As we said, you'll need Bower & Gulp, so if you want you can install as many as 
 npm install -g yo bower gulp
 ```
 
-Problems? See below:
+Problems? [See below](https://github.com/himynameisdave/eggs-genny/wiki/Installation-Setup#what-the-s-h-i-t-is-this).
 
 ####Step 2:
 Install the greatest Yeoman genny known to man (step off, [generator-angular](https://github.com/yeoman/generator-angular)!):
