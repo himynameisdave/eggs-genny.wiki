@@ -4,6 +4,9 @@ I don't think there's really many reasonable uses for yanking [jQuery](http://jq
 
 Having said that, I know it helps people develop better web apps faster, and hey I'm all for that. So if you want jQuery in your project, eggs-genny has got your back.
 
+---
+###Whats Included
+
 It is included under `app/lib/js/` and will be added to your `index.html` file like this:
 ```html
 <script type="text/javascript" src="lib/js/jquery.js"></script>
