@@ -26,25 +26,15 @@ Thats it. You've got eggs-genny on your system.
 yo eggs-genny
 ```
 
-####Step 4a:
-Answer some questions about the following dependencies:
-- [jQuery](http://jquery.com/)
-- [Angular](https://angularjs.org/)
-- [Bootstrap](http://getbootstrap.com/) (only the CSS, [fuck their goofy JS components](http://getbootstrap.com/javascript/))
-- [GSAP](http://greensock.com/gsap)
+This is where shit gets real.
 
-####Step 4b (for GSAP users):
-Answer if you want [TweenLite & TimelineLite](https://greensock.com/docs/#/HTML5/GSAP/TweenLite/) or [TweenMax & TimelineMax](https://greensock.com/docs/#/HTML5/GSAP/TweenMax/), and then answer which GSAP plugins you want:
-- [AttrPlugin](https://greensock.com/AttrPlugin)
-- [CSSPlugin](https://greensock.com/CSSPlugin)
-- [CSSRulePlugin](https://greensock.com/CSSRulePlugin)
-- [EasePack](https://greensock.com/get-started-js#easing)
-- [RaphaelPlugin](https://greensock.com/RaphaelPlugin)
-- [RoundPropsPlugin](https://greensock.com/RoundPropsPlugin)
-- [ScrollToPlugin](https://greensock.com/ScrollToPlugin)
+
+
+####Step 4:
+Answer some questions about which dependencies you would like. You can learn all about the dependencies that eggs-genny has to offer on the dependency pages. People using the [GSAP](https://greensock.com/gsap) animation platform will also be asked additional questions.
 
 ####Step 5 (for some users):
-eggs-genny attempts to do an `npm install` of the necessary dependencies. Depending on how permissions are configured on your system, you may also need to run it with `sudo` after doing step 4. You can see more about this [below](https://github.com/himynameisdave/eggs-genny/wiki/Installation-Setup#what-the-s-h-i-t-is-this).
+So if you saw a bunch of like errors or red stuff toward the end of that, then you may need to do this one tiny extra step. eggs-genny attempts to do an `npm install` of the necessary dependencies. Depending on how permissions are configured on your system, you may also need to run it with `sudo` after doing step 4. You can see more about this [below](https://github.com/himynameisdave/eggs-genny/wiki/Installation-Setup#what-the-s-h-i-t-is-this).
 
 ---
 
@@ -56,6 +46,7 @@ Don't panic, it's all good. All you need to do is throw `sudo` in front of those
 ```bash
 sudo npm install
 ```
+And then type your password. You probably won't be able to see what you're typing DON'T SCREW UP! Just kidding it's nbd if you do.
 
 `sudo` is short for [pseudoephedrine](http://en.wikipedia.org/wiki/Pseudoephedrine), which is what some commands need to be run on some people's system. 
 
