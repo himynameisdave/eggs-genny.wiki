@@ -6,7 +6,7 @@
 2. **Dependencies**
  - [Overview](https://github.com/himynameisdave/eggs-genny/wiki/Dependencies)
  - [jQuery](https://github.com/himynameisdave/eggs-genny/wiki/jQuery)
- - Angular
+ - [Angular](https://github.com/himynameisdave/eggs-genny/wiki/Angular)
  - Bootstrap CSS
  - GSAP
 3. **Usage**
