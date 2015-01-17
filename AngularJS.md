@@ -26,5 +26,6 @@ A `app/partials/` folder will be added to store partial .html files in.
 
 The `gulp build` task is a little different if you are using Angular. Namely, it installs two additional gulp plugins to help build Angular:
  - [gulp-ng-annotate](https://www.npmjs.com/package/gulp-ng-annotate) - to handle Angular's poor framework design choice where minifying an Angular app 'breaks' it
+
 - [gulp-angular-htmlify](https://github.com/pgilad/gulp-angular-htmlify) - to add a `data-` prefix to Angular directives so that if the markup was run through [a validator](http://validator.w3.org/) it would pass (what, aren't I the only one who gets a hard on for web standards?)
 
