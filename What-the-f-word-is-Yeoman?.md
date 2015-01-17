@@ -1,6 +1,7 @@
 So if you're new, then at this point you're probably like "What the f-word is Yeoman?" and are ready to table-flip some shit because the real web development world is changing so fast and there's always some new spiffy stupiddumbass thing to 'optimize your workflow'.
 
 ![table flip grrr pb-adventuretime](http://i.kinja-img.com/gawker-media/image/upload/s--VdVOfKQ4--/c_fit,fl_progressive,q_80,w_636/18k5j277jzqwlgif.gif)
+>*PB is sick of having to learn some new technology every 6 months.*
 
 Which is why I'm going to have to ask you, for two paragraphs, to shut your face and listen because this [Yeoman](http://yeoman.io/) thing is actually just f-wording amazing & will save you *loads and loads* of time in setting up your various projects.
 
