@@ -2,11 +2,11 @@
 
 #####*First, a quick word on Gulp:*
 
-By default, eggs-genny uses [Gulp](http://gulpjs.com/) as a task-runner (porting it to Grunt soon, as well as a pure [npm-based](http://blog.keithcirkel.co.uk/why-we-should-stop-using-grunt/) solution!). Gulp was chosen because of it's simplicity as well as it's 'one-plugin/one-thing' mentality. Once you use Gulp and wrangle the concept of [task dependency](https://github.com/gulpjs/gulp/blob/master/docs/recipes/running-tasks-in-series.md) (i.e: Task B is dependent on Task A being done before it can start it's thing) it's super easy to get it to do whatever you want. If you are a Grunt fan, help out the project by developing a Grunt build option (as I know more about Gulp than I do Grunt).
+By default, eggs-genny uses [Gulp](http://gulpjs.com/) as a task-runner (porting it to Grunt soon, as well as a pure [npm-based](http://blog.keithcirkel.co.uk/why-we-should-stop-using-grunt/) solution!). Gulp was chosen because of it's simplicity as well as it's 'one-plugin/one-thing' mentality. Once you use Gulp and wrangle the concept of [task dependency](https://github.com/gulpjs/gulp/blob/master/docs/recipes/running-tasks-in-series.md) (i.e: Task B is dependent on Task A being done before it can start it's thing) it's super easy to get it to do whatever you want, synchronously or async. If you are a Grunt fan, help out the project by developing a Grunt build option (as I know more about Gulp than I do Grunt).
 
 ---
 
-Even if you have no experience with a task runner, that's fine because I'm going to show you the exact commands you have to copy & paste into your terminal to start developing like a boss. Here's a rundown of the essential **development** tasks that eggs-genny offers (we'll cover tasks for building a production-ready app [over here]())
+Even if you have no experience with a task runner, that's fine because I'm going to show you the exact commands you have to copy & paste into your terminal to start developing like a boss. Here's a rundown of the essential **development** tasks that eggs-genny offers (we'll cover tasks for building a production-ready app [over here](https://github.com/himynameisdave/eggs-genny/wiki/Gulp:-Build))
 
 #####Default
 ```
