@@ -1,4 +1,4 @@
-Welcome to the eggs-genny wiki!
+###Welcome to the eggs-genny wiki!
 
 ![eggggies](http://31.media.tumblr.com/tumblr_m4jk26ikIN1qasthro1_400.gif)
 
