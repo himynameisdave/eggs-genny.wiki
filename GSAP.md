@@ -16,7 +16,12 @@ It was actually first made as an ActionScript library. Seeing as these guys have
 
 ---
 
-###TweenLite or TweenMax
+###What's Included
+
+What's included depends on some preferences because GSAP encompasses a wide range of tools and plugins for web animation:
+
+
+####TweenLite or TweenMax
 
 The first thing eggs-genny asks you after you tell it you want some GSAP is if you would like to use [TweenLite](https://greensock.com/tweenlite) or TweenMax. If you are tooling around, doing some minor animation stuff, I'd recommend [TweenLite](https://greensock.com/tweenlite), because it pretty much gives you all the features you'd ever need. And you can upgrade to TweenMax at any time without changing any code because TweenMax extends TweenLite.
 
@@ -24,9 +29,8 @@ The first thing eggs-genny asks you after you tell it you want some GSAP is if y
 
 [TweenMax](https://greensock.com/tweenmax) comes with a shitload of stuff (to my surprise), all in one handy file. It has all that TweenLite stuff and the Timeline stuff, as well as a bunch of key plugins for it. This is kind of extra though if all you want to do is animate a few small things. [TweenMax](https://greensock.com/tweenmax) is the kind of thing a startup like [Vretta](http://www.vretta.com/) uses to power interactive HTML5-based math lessons.
 
----
 
-###Plugins
+####Plugins
 
 There are a number of plugins for GSAP that extend it. eggs-genny is going to ask you which ones you want. Now you could just use TweenMax, which comes with a bunch of common plugins already, or you could go with TweenLite and then pick some plugins for it. Regardless, if you want info on what these plugins do, just follow the links to the Greensock site below: (descriptions coming straight from Greensock)
 
