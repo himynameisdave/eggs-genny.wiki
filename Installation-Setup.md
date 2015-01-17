@@ -51,4 +51,3 @@ sudo npm install
 And then type your password. You probably won't be able to see what you're typing DON'T SCREW UP! Just kidding it's nbd if you do.
 
 `sudo` is short for [pseudoephedrine](http://en.wikipedia.org/wiki/Pseudoephedrine), which is what some commands need to be run on some people's system. 
-
