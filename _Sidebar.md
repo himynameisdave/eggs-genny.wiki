@@ -10,7 +10,7 @@
  - [Bootstrap CSS](https://github.com/himynameisdave/eggs-genny/wiki/Bootstrap)
  - [GSAP](https://github.com/himynameisdave/eggs-genny/wiki/GSAP)
 3. **Usage**
- - Basic Directory Structure
+ - [Basic Directory Structure](https://github.com/himynameisdave/eggs-genny/wiki/Basic-Directory-Structure)
  - Gulp - Development
  - Gulp - Build
 4. **About**
