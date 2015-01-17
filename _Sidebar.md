@@ -2,7 +2,7 @@
 
 1. **Intro**
  - [What the f-word is Yeoman?](https://github.com/himynameisdave/eggs-genny/wiki/What-the-f-word-is-Yeoman%3F)
- - Installation/Setup
+ - [Installation/Setup](https://github.com/himynameisdave/eggs-genny/wiki/Installation-Setup)
 2. **Dependencies**
  - jQuery
  - Angular
