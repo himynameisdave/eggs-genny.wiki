@@ -61,5 +61,25 @@ There are a number of plugins for GSAP that extend it. eggs-genny is going to as
 - [ScrollToPlugin](https://greensock.com/ScrollToPlugin) - Allows TweenLite and TweenMax to animate the scroll position of either the window or a DOM element's content.
 - [TextPlugin](https://greensock.com/TextPlugin) - Tweens the text content of a DOM element, replacing it one character or word at a time.
 
+These plugins are brought into your `index.html` file as such (only the ones you selected are added):
+
+```html
+<script type="text/javascript" src="lib/js/AttrPlugin.js"></script>
+<script type="text/javascript" src="lib/js/BezierPlugin.js"></script>
+<script type="text/javascript" src="lib/js/CSSPlugin.js"></script>
+<script type="text/javascript" src="lib/js/CSSRulePlugin.js"></script>
+<script type="text/javascript" src="lib/js/DirectionalRotationPlugin.js"></script>
+<script type="text/javascript" src="lib/js/EaselPlugin.js"></script>
+<script type="text/javascript" src="lib/js/EasePack.js"></script>
+<script type="text/javascript" src="lib/js/KineticPlugin.js"></script>
+<script type="text/javascript" src="lib/js/RaphaelPlugin.js"></script>
+<script type="text/javascript" src="lib/js/RoundPropsPlugin.js"></script>
+<script type="text/javascript" src="lib/js/ScrollToPlugin.js"></script>
+<script type="text/javascript" src="lib/js/TextPlugin.js"></script>
+```
+
+These are also unminified, as they get minified during the build process. They are brought in after the TweenLite/Max stuff, but before your `app.js` script.
+
+
 
 
