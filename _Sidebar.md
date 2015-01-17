@@ -5,7 +5,7 @@
  - [Installation/Setup](https://github.com/himynameisdave/eggs-genny/wiki/Installation-Setup)
 2. **Dependencies**
  - [Overview](https://github.com/himynameisdave/eggs-genny/wiki/Dependencies)
- - jQuery
+ - [jQuery](https://github.com/himynameisdave/eggs-genny/wiki/jQuery)
  - Angular
  - Bootstrap CSS
  - GSAP
