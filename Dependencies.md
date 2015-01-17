@@ -14,7 +14,7 @@ Despite the fact that it's 2015 and you [really shouldn't be using it]((http://y
 ####[AngularJS](https://github.com/himynameisdave/eggs-genny/wiki/Angular)
 Here's where you can see my dependency needs shining through. I really enjoy working with AngularJS, on large and small projects, despite what [jackasses with accounts on Medium](https://medium.com/@mnemon1ck/why-you-should-not-use-angularjs-1df5ddf6fc99) might say. As with jQuery, if you don't want it, don't use it.
 
-####Bootstrap CSS
+####[Bootstrap CSS](https://github.com/himynameisdave/eggs-genny/wiki/Bootstrap)
 I included [Bootstrap](http://getbootstrap.com/css/), but only the CSS because I find their JS components goofy & bulky. Will the JS components be added, with some customization options? Probably not soon but hey if that's something you want added go ahead and make a PR.
 
 ####GSAP
