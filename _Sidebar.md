@@ -1,0 +1,18 @@
+##The Goods
+
+1. **Intro**
+ - What the f-word is Yeoman?
+ - Installation/Setup
+2. **Dependencies**
+ - jQuery
+ - Angular
+ - Bootstrap CSS
+ - GSAP
+3. **Usage**
+ - Basic Directory Structure
+ - Gulp - Development
+ - Gulp - Build
+4. **About**
+ - Philosophy
+ - Planned Features
+ - Gimmie A Hand?
