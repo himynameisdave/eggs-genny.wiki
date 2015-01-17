@@ -1,7 +1,7 @@
 ##The Goods
 
 1. **Intro**
- - What the f-word is Yeoman?
+ - [What the f-word is Yeoman](https://github.com/himynameisdave/eggs-genny/wiki/What-the-f-word-is-Yeoman%3F)?
  - Installation/Setup
 2. **Dependencies**
  - jQuery
