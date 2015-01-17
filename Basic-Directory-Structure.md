@@ -37,7 +37,7 @@ The basic directory tree produced from running `yo eggs-genny` is as follows:
  | package.json
 ```
 
-Pretty ugly, right? Lets go through it.
+Pretty ugly when it's guts are ripped right open for you, eh? Lets go through it together and make sense of what's going on.
 
 ---
 
