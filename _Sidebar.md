@@ -7,7 +7,7 @@
  - [Overview](https://github.com/himynameisdave/eggs-genny/wiki/Dependencies)
  - [jQuery](https://github.com/himynameisdave/eggs-genny/wiki/jQuery)
  - [Angular](https://github.com/himynameisdave/eggs-genny/wiki/Angular)
- - Bootstrap CSS
+ - [Bootstrap CSS](https://github.com/himynameisdave/eggs-genny/wiki/Bootstrap)
  - GSAP
 3. **Usage**
  - Basic Directory Structure
