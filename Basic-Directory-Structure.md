@@ -1,6 +1,6 @@
 ##Basic Directory Structure
 
-The basic directory tree is as follows:
+The basic directory tree produced from running `yo eggs-genny` is as follows:
 
 ```
 ./
