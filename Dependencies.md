@@ -9,7 +9,7 @@ Now, when I, [@himynameisdave](https://github.com/himynameisdave), first wrote e
 Currently, there are 4 main dependency branches:
 
 ####[jQuery](https://github.com/himynameisdave/eggs-genny/wiki/jQuery)
-Despite the fact that it's 2015 and you [really shouldn't be using it]((http://youmightnotneedjquery.com/)), [jQuery](http://jquery.com/) it is still included as an option. Don't like it? Then don't check it.
+Despite the fact that it's 2015 and you [really shouldn't be using it](http://youmightnotneedjquery.com/), [jQuery](http://jquery.com/) it is still included as an option. Don't like it? Then don't check it.
 
 ####[AngularJS](https://github.com/himynameisdave/eggs-genny/wiki/Angular)
 Here's where you can see my dependency needs shining through. I really enjoy working with AngularJS, on large and small projects, despite what [jackasses with accounts on Medium](https://medium.com/@mnemon1ck/why-you-should-not-use-angularjs-1df5ddf6fc99) might say. As with jQuery, if you don't want it, don't use it.
