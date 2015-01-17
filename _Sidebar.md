@@ -11,7 +11,7 @@
  - [GSAP](https://github.com/himynameisdave/eggs-genny/wiki/GSAP)
 3. **Usage**
  - [Basic Directory Structure](https://github.com/himynameisdave/eggs-genny/wiki/Basic-Directory-Structure)
- - Gulp - Development
+ - [Gulp - Development](https://github.com/himynameisdave/eggs-genny/wiki/Gulp:-Development)
  - Gulp - Build
 4. **About**
  - Philosophy
