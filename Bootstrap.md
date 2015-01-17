@@ -4,3 +4,12 @@ The JS components were left out because they were seen as not as crucial as the 
 
 ---
 
+###Whats Included
+
+The Bootstrap CSS will live in `app/lib/css/` and be brought in before your stylesheet in the `index.html` file:
+
+```html
+<link rel="stylesheet" type="text/css" href="css/bootstrap.css"	/>
+```
+
+The unminified version is used in development but is minified during the build process.
