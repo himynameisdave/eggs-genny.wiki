@@ -1,5 +1,3 @@
-*Help out by checking out this page. (Coming soon)*
-
----
-
 *~~Built~~ Written by Dave Lunny in the beautiful year 2015*
+
+*Want to see your name down here? Contribute by to the project and/or wiki.:ok_hand:*
