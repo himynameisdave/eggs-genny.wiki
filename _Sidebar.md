@@ -15,4 +15,4 @@
 4. **About**
  - Philosophy
  - Planned Features
- - Gimmie A Hand?
+ - Help a Brother Out?
