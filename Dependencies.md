@@ -17,7 +17,7 @@ Here's where you can see my dependency needs shining through. I really enjoy wor
 ####[Bootstrap CSS](https://github.com/himynameisdave/eggs-genny/wiki/Bootstrap)
 I included [Bootstrap](http://getbootstrap.com/css/), but only the CSS because I find their JS components goofy & bulky. Will the JS components be added, with some customization options? Probably not soon but hey if that's something you want added go ahead and make a PR.
 
-####GSAP
+####[GSAP](https://github.com/himynameisdave/eggs-genny/wiki/GSAP)
 Greensock Animation Platform, which is a sweet JavaScript-based animation framework. Super robust, and free to use (aside from some paid plugins), it gets a lot done and has a super simple API.
 
 ---
