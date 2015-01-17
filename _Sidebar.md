@@ -12,7 +12,7 @@
 3. **Usage**
  - [Basic Directory Structure](https://github.com/himynameisdave/eggs-genny/wiki/Basic-Directory-Structure)
  - [Gulp - Development](https://github.com/himynameisdave/eggs-genny/wiki/Gulp:-Development)
- - Gulp - Build
+ - [Gulp - Build](https://github.com/himynameisdave/eggs-genny/wiki/Gulp:-Build)
 4. **About**
  - Philosophy
  - Planned Features
