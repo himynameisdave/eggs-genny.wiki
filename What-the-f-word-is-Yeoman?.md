@@ -5,7 +5,7 @@ So if you're new, then at this point you're probably like "What the f-word is Ye
 
 Which is why I'm going to have to ask you, for two paragraphs, to shut your face and listen because this [Yeoman](http://yeoman.io/) thing is actually just f-wording amazing & will save you *loads and loads* of time in setting up your various projects.
 
-First thing is: Do you use the command line? No? Use it. It's 2015. If you don't have [node.js](http://nodejs.org/) installed on your system, then stop reading and go back to making your [suuuuuper cooool websites](http://www.worlds-worst-website.com/) and leave the web app building to the real developers. Sorry if that's harsh but like come on node is so useful and so easy to use.
+First thing is: Do you use the command line? No? Use it. It's 2015. If you don't have [node.js](http://nodejs.org/) installed on your system, then stop reading and go back to making your [suuuuuper cooool websites](http://www.worlds-worst-website.com/) while we do this Yeoman thing.
 
 Okay so wtf is Yeoman right? Well, you know how when you start a project there's a lot of setting stuff up and linking files to your `index.html` and making sure you have the most recently updated version of blah blah blah yadda yadda. Yeoman does all that shit for you. There are essentially a bunch of 'generators', eggs-genny being (*the best*) one of them, that ask you a few questions about your project specifically, and then goes ahead and scaffolds the thing out (like puts all the folders and files in the right place with all the boilerplate crap you usually add to the files).
 
