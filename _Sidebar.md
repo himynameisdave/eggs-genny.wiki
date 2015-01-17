@@ -4,7 +4,7 @@
  - [What the f-word is Yeoman?](https://github.com/himynameisdave/eggs-genny/wiki/What-the-f-word-is-Yeoman%3F)
  - [Installation/Setup](https://github.com/himynameisdave/eggs-genny/wiki/Installation-Setup)
 2. **Dependencies**
- - Overview
+ - [Overview](https://github.com/himynameisdave/eggs-genny/wiki/Dependencies)
  - jQuery
  - Angular
  - Bootstrap CSS
