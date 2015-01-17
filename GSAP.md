@@ -29,6 +29,17 @@ The first thing eggs-genny asks you after you tell it you want some GSAP is if y
 
 [TweenMax](https://greensock.com/tweenmax) comes with a shitload of stuff (to my surprise), all in one handy file. It has all that TweenLite stuff and the Timeline stuff, as well as a bunch of key plugins for it. This is kind of extra though if all you want to do is animate a few small things. [TweenMax](https://greensock.com/tweenmax) is the kind of thing a startup like [Vretta](http://www.vretta.com/) uses to power interactive HTML5-based math lessons.
 
+**TweenLite & TimelineLite** are brought into your `index.html` file as such:
+
+```html
+<script type="text/javascript" src="lib/js/TweenLite.js"></script>
+<script type="text/javascript" src="lib/js/TimelineLite.js"></script>
+```
+
+**TweenMax** is brought into your `index.html` file as such:
+<script type="text/javascript" src="lib/js/TweenMax.js"></script>
+
+Both are unminified, as the they get minified during the build process. They are both brought in before your main `app.js` file.
 
 ####Plugins
 
