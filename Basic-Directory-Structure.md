@@ -10,7 +10,7 @@ The basic directory tree produced from running `yo eggs-genny` is as follows:
  | | | style.css
  | | | style.less
  | | img/
- | | ...all image files go here...
+ | | | ...all image files go here...
  | | index.html
  | | js/
  | | | app.js
