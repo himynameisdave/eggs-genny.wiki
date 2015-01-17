@@ -24,4 +24,24 @@ The first thing eggs-genny asks you after you tell it you want some GSAP is if y
 
 [TweenMax](https://greensock.com/tweenmax) comes with a shitload of stuff (to my surprise), all in one handy file. It has all that TweenLite stuff and the Timeline stuff, as well as a bunch of key plugins for it. This is kind of extra though if all you want to do is animate a few small things. [TweenMax](https://greensock.com/tweenmax) is the kind of thing a startup like [Vretta](http://www.vretta.com/) uses to power interactive HTML5-based math lessons.
 
+---
+
+###Plugins
+
+There are a number of plugins for GSAP that extend it. eggs-genny is going to ask you which ones you want. Now you could just use TweenMax, which comes with a bunch of common plugins already, or you could go with TweenLite and then pick some plugins for it. Regardless, if you want info on what these plugins do, just follow the links to the Greensock site below: (descriptions coming straight from Greensock)
+
+- [AttrPlugin](https://greensock.com/AttrPlugin) - Tweens any numeric attribute of a DOM element.
+- [BezierPlugin](https://greensock.com/BezierPlugin-JS) - Animate virtually any property (or properties) along a curved Bezier path which you define as an array of points/values.
+- [CSSPlugin](https://greensock.com/CSSPlugin) - With the help of the CSSPlugin, GSAP can animate almost any css-related property of DOM elements.
+- [CSSRulePlugin](https://greensock.com/CSSRulePlugin) - Allows TweenLite and TweenMax to animate the raw style sheet rules which affect all objects of a particular selector.
+- [DirectionalRotationPlugin]() - 
+- [EaselPlugin](https://greensock.com/EaselPlugin) - Tweens special EaselJS-related properties for things like saturation, contrast, tint, colorize, brightness, exposure, and hue.
+- [EasePack](https://greensock.com/get-started-js#easing) - A bunch of extra eases you can use.
+- [KineticPlugin](https://greensock.com/KineticPlugin) - Enables TweenLite and TweenMax to animate properties of KineticJS objects.
+- [RaphaelPlugin](https://greensock.com/RaphaelPlugin) - Enables TweenLite and TweenMax to animate properties of Raphael JavaScript objects.
+- [RoundPropsPlugin](https://greensock.com/RoundPropsPlugin) - Rounds the inbetween values in a tween to the nearest integer.
+- [ScrollToPlugin](https://greensock.com/ScrollToPlugin) - Allows TweenLite and TweenMax to animate the scroll position of either the window or a DOM element's content.
+- [TextPlugin](https://greensock.com/TextPlugin) - Tweens the text content of a DOM element, replacing it one character or word at a time.
+
+
 
