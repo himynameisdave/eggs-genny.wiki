@@ -28,10 +28,12 @@ yo eggs-genny
 
 This is where shit gets real.
 
-
+[eggs-genny startup](http://i.imgur.com/7oepdLv.png)
 
 ####Step 4:
-Answer some questions about which dependencies you would like. You can learn all about the dependencies that eggs-genny has to offer on the dependency pages. People using the [GSAP](https://greensock.com/gsap) animation platform will also be asked additional questions.
+Answer some questions about you and your app. Then answer some questions about the dependencies you want.
+
+You can learn all about the dependencies that eggs-genny has to offer on the dependency pages. If you are using the [GSAP](https://greensock.com/gsap) animation platform will also be asked additional questions about which plugins you would like to use.
 
 ####Step 5 (for some users):
 So if you saw a bunch of like errors or red stuff toward the end of that, then you may need to do this one tiny extra step. eggs-genny attempts to do an `npm install` of the necessary dependencies. Depending on how permissions are configured on your system, you may also need to run it with `sudo` after doing step 4. You can see more about this [below](https://github.com/himynameisdave/eggs-genny/wiki/Installation-Setup#what-the-s-h-i-t-is-this).
