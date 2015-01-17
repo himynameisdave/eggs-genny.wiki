@@ -8,7 +8,7 @@ Now, when I, [@himynameisdave](https://github.com/himynameisdave), first wrote e
 
 Currently, there are 4 main dependency branches:
 
-####jQuery
+####[jQuery](https://github.com/himynameisdave/eggs-genny/wiki/jQuery)
 Despite the fact that it's 2015 and you [really shouldn't be using it]((http://youmightnotneedjquery.com/)), [jQuery](http://jquery.com/) it is still included as an option. Don't like it? Then don't check it.
 
 ####AngularJS
