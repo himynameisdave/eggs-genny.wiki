@@ -21,7 +21,7 @@ npm install -g generator-eggs-genny
 Thats it. You've got eggs-genny on your system.
 
 ####Step 3:
-[`cd`](http://en.wikipedia.org/wiki/Cd_%28command%29) into your little rag-tag project and run:
+[`cd`](http://en.wikipedia.org/wiki/Cd_%28command%29) into your rag-tag little project and run:
 ```bash
 yo eggs-genny
 ```
