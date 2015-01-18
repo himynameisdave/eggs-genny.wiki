@@ -14,5 +14,5 @@
  - [Gulp - Development](https://github.com/himynameisdave/eggs-genny/wiki/Gulp:-Development)
  - [Gulp - Build](https://github.com/himynameisdave/eggs-genny/wiki/Gulp:-Build)
 4. **About**
- - Planned Features
+ - [Planned Features](https://github.com/himynameisdave/eggs-genny/wiki/Planned-Features)
  - Help a Brother Out?
