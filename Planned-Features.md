@@ -6,7 +6,7 @@ Here's some ideas that could/should be added to eggs-genny. In no particular ord
 
 - Bring in [Grunt](gruntjs.com) as a task-runner option
 
-- Bring in a [pre-npm](http://blog.keithcirkel.co.uk/why-we-should-stop-using-grunt/) task runner option
+- Bring in a [pure-npm](http://blog.keithcirkel.co.uk/why-we-should-stop-using-grunt/) task runner option
 
 - Ask a few questions to configure the build process a little (such as which plugins/modules they want to use)
 
