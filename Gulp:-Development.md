@@ -27,18 +27,23 @@ http://localhost:6969/app/index.html
 
 Okay so if you aren't aware yet of the greatest developer tool ever invented, feast your eyes on [LiveReload](https://chrome.google.com/webstore/detail/livereload/jnihajbhpnppcggbcgedagnkighmdlei?hl=en) which is a free Chrome extension that, when configured, runs with Gulp. So you have the LiveReload going on that url above, and then whenever your files are changed, the page automagically reloads.
 
-Here's what 
+Here's what you do. You download the Chrome extension and run `gulp` or `gulp reload-me`, then in the browser window running your app turn on LiveReload. When Gulp spots changes to your main files under `app/`, such as your `css/style.less` file or your `js/script.js` file, or even your `.hmtl` files, it will trigger the LiveReload and the page is reloaded for you!
+
+As mentioned, Gulp watches some files and runs tasks depending on what files are changed.
+- all `.less` files are compiles to css on save
+- any `.js` files changed get run through [js-hint](https://www.npmjs.com/package/gulp-jshint) and reported to the console
+- and then as stated if any changes to main files are detected then the app will reload
 
 
-By simply running , you will get a watch on all the main dev files under the `app`. Any saved LESS files will compile to CSS. A livereload will be triggered on the change of any of these files (for CSS this is after it is compiled from LESS).
+#####`validate-me`
 
-####Validate
 ```
 gulp validate-me
 ```
-This one is currently just a quick jshint report. Will be beefed up soon!
 
+This one isn't part of the default `gulp` task or the `reload-me` task (though the `validate-js` task is used when .js files are saved). You can run this at any time to test your js and css at the same time. By the way, the command to just test the css is `validate-css`.
 
+---
 
 #####*Utilities*
 Yeah, there's a few 'utility' functions. One is a hilarious error message and another just logs stuff in a more visible way. These will one day be npm modules too and will then just get required in so as to keep the `gulpfile.js` clean.
