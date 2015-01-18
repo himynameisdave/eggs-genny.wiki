@@ -21,4 +21,4 @@ The stupid name derives from a [punny](http://en.wikipedia.org/wiki/Pun) line th
 
 >*An EGGS-ellent Yeoman GENNY-erator for building modern web apps.*
 
-####Dumb name, great generator.
+#####*Dumb name, great generator.*
