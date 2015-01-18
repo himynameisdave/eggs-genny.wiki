@@ -28,7 +28,7 @@ Don't go and have a meltdown...
 
 ![meltdown](http://www.reactiongifs.com/r/mltdwn.gif)
 
-As I stated above, there are more on the way. If you want one, then contribute to the project or at least suggest your idea. Slowly but surely eggs-genny will be able to offer up many options for building any web app.
+As I stated above, there are more on the way. If you want one, then [contribute to the project](https://github.com/himynameisdave/eggs-genny/wiki/Help-a-brother-out%3F) or at least suggest your idea. Slowly but surely eggs-genny will be able to offer up many options for building any web app.
 
 
 
