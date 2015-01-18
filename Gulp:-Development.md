@@ -46,9 +46,7 @@ This one isn't part of the default `gulp` task or the `reload-me` task (though t
 ---
 
 #####*Utilities*
-Yeah, there's a few 'utility' functions. One is a hilarious error message and another just logs stuff in a more visible way. These will one day be npm modules too and will then just get required in so as to keep the `gulpfile.js` clean.
-
-You can fully remove all instances of these if you want, they are non-essential.
+These are just a few functions that aid in the task running process, such as timestamping the reload and logging things in a visible way. There is also a custom reporter for css-lint.
 
 #####*Supported browsers*
 
@@ -56,4 +54,4 @@ There is a variable at the top of the Gulpfile called `supportedBrowsers` which 
 ```javascript
   supportedBrowsers = [ 'last 4 versions', '> 0.5%', 'ie 7', 'ff 3', 'Firefox ESR', 'Android 2.1' ];
 ```
-...which of course you can reset to whatever you like. Read more on Autoprefixer and the various browser strings [over here](http://css-tricks.com/autoprefixer/).
+...which of course you can reset to whatever you like. Read more on Autoprefixer and the various browser strings [over here](http://css-tricks.com/autoprefixer/). 
